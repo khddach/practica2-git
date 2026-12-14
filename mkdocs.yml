@@ -1,0 +1,10 @@
+site_name: Reservas DAW
+
+theme:
+  name: mkdocs
+  language: es
+
+nav:
+  - Inicio: index.md
+  - Instalación: instalacion.md
+  - Pruebas: pruebas.md
