@@ -4,4 +4,6 @@
  * @param {number} precio Precio por plaza.
  * @returns {number} Importe total.
  */
-export const total = (plazas, precio) => plazas * precio;
+export function total(plazas, precio) {
+    return plazas * precio;
+}
