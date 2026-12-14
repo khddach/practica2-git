@@ -1,17 +1,16 @@
-# Welcome to MkDocs
+# Reservas
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Proyecto sencillo de reservas de talleres.
 
-## Commands
+La página muestra los talleres disponibles.
+La función total calcula el precio de una reserva.
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## Tecnologías
 
-## Project layout
-
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+- HTML
+- JavaScript
+- Node.js
+- Git y GitHub
+- GitHub Actions
+- MkDocs
+- JSDoc
