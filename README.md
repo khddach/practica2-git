@@ -1,8 +1,10 @@
 # Reservas
 
-Aplicación sencilla de reservas de talleres.
-Permite consultar los talleres y calcular el
-precio total de una reserva.
+Proyecto sencillo de reservas de talleres.
+
+La aplicación muestra los talleres disponibles
+y permite calcular el precio total de una reserva
+mediante una función de JavaScript.
 
 ## Tecnologías
 
@@ -11,39 +13,28 @@ precio total de una reserva.
 - Node.js
 - Git y GitHub
 - GitHub Actions
+- MkDocs
 
-## Requisitos
+## Documentación
 
-- Git
-- Node.js 24
-- npm
+### MkDocs
 
-## Instalación
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+mkdocs build
+mkdocs serve
+```
+
+La documentación HTML se genera en site/.
+Se puede consultar en http://127.0.0.1:8000.
+
+### JSDoc
 
 ```bash
-git clone https://github.com/khddach/practica2-git.git
-cd practica2-git
 npm ci
+npx jsdoc precio.js -d docs-api
 ```
 
-## Ejecución
-
-Abrir el archivo index.html en el navegador.
-
-## Pruebas
-
-```bash
-npm test
-```
-
-El resultado esperado es una prueba correcta:
-dos plazas de 5 euros cuestan 10 euros.
-
-## Variables de entorno
-
-El proyecto no necesita variables de entorno
-ni credenciales.
-
-## Autor
-
-Trabajo realizado individualmente.
+Abrir docs-api/index.html en el navegador.
